@@ -1,0 +1,300 @@
+{
+ "cidr": "10.99.0.0/24",
+ "note": "Du lieu mau gia lap, dai rieng 10.99.0.0/24, MAC gia (02:00:...). Khong phai du lieu that.",
+ "scans": [
+  {
+   "started_at": "2026-12-01T08:00:00+07:00",
+   "finished_at": "2026-12-01T08:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    },
+    {
+     "ip": "10.99.0.13",
+     "icmp": "NO_REPLY",
+     "arp": "NONE",
+     "hostname": "printer-13"
+    },
+    {
+     "ip": "10.99.0.14",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0e",
+     "rtt_ms": 1.5
+    },
+    {
+     "ip": "10.99.0.20",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:14",
+     "rtt_ms": 1.5
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-01T20:00:00+07:00",
+   "finished_at": "2026-12-01T20:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    },
+    {
+     "ip": "10.99.0.14",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0e",
+     "rtt_ms": 1.5
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-02T08:00:00+07:00",
+   "finished_at": "2026-12-02T08:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    },
+    {
+     "ip": "10.99.0.14",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0e",
+     "rtt_ms": 1.5
+    },
+    {
+     "ip": "10.99.0.15",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0f",
+     "rtt_ms": 1.5
+    },
+    {
+     "ip": "10.99.0.15",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:95",
+     "rtt_ms": 1.5
+    },
+    {
+     "ip": "10.99.1.5",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:55"
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-03T08:00:00+07:00",
+   "finished_at": "2026-12-03T08:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    },
+    {
+     "ip": "10.99.0.14",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0e",
+     "rtt_ms": 1.5
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-04T08:00:00+07:00",
+   "finished_at": "2026-12-04T08:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    },
+    {
+     "ip": "10.99.0.14",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:94",
+     "rtt_ms": 1.5
+    },
+    {
+     "ip": "10.99.0.30",
+     "icmp": "ERROR",
+     "arp": "NONE"
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-05T08:00:00+07:00",
+   "finished_at": "2026-12-05T08:05:00+07:00",
+   "complete": true,
+   "arp_available": false,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NOT_ATTEMPTED"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "NOT_ATTEMPTED",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "NOT_ATTEMPTED"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "NOT_ATTEMPTED"
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-06T08:00:00+07:00",
+   "finished_at": "2026-12-06T08:05:00+07:00",
+   "complete": true,
+   "arp_available": true,
+   "default": {
+    "icmp": "NO_REPLY",
+    "arp": "NONE"
+   },
+   "observations": [
+    {
+     "ip": "10.99.0.10",
+     "icmp": "REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0a",
+     "rtt_ms": 1.5,
+     "hostname": "pc-10"
+    },
+    {
+     "ip": "10.99.0.11",
+     "icmp": "NO_REPLY",
+     "arp": "ACTIVE",
+     "mac": "02:00:00:00:00:0b"
+    },
+    {
+     "ip": "10.99.0.12",
+     "icmp": "NO_REPLY",
+     "arp": "CACHE",
+     "mac": "02:00:00:00:00:0c"
+    }
+   ]
+  }
+ ]
+}

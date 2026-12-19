@@ -1,0 +1,882 @@
+{
+ "note": "SYNTHETIC; documentation MACs only",
+ "port_groups": {
+  "HIS": [
+   "GE21",
+   "GE22"
+  ]
+ },
+ "lldp": [
+  {
+   "id": "TC-T01-01",
+   "q": {
+    "query_ok": true,
+    "data_valid": true,
+    "neighbors": [
+     {
+      "chassis_id": "00:00:5e:00:53:a0",
+      "port_id": "1"
+     }
+    ]
+   },
+   "exp": "NEIGHBOR_PRESENT"
+  },
+  {
+   "id": "TC-T01-02",
+   "q": {
+    "query_ok": true,
+    "data_valid": true,
+    "neighbors": []
+   },
+   "exp": "NO_NEIGHBOR"
+  },
+  {
+   "id": "TC-T01-03",
+   "q": {
+    "query_ok": false,
+    "data_valid": false,
+    "neighbors": null
+   },
+   "exp": "UNKNOWN"
+  },
+  {
+   "id": "TC-T01-04",
+   "q": {
+    "query_ok": true,
+    "data_valid": false,
+    "neighbors": []
+   },
+   "exp": "UNKNOWN",
+   "note": "MIB returned no usable data (G2282x case)"
+  },
+  {
+   "id": "TC-T01-05",
+   "q": {
+    "query_ok": true,
+    "data_valid": true,
+    "neighbors": null
+   },
+   "exp": "UNKNOWN"
+  },
+  {
+   "id": "TC-T01-06",
+   "q": {
+    "query_ok": true,
+    "data_valid": true,
+    "neighbors": [
+     {
+      "chassis_id": "00:00:5e:00:53:a0",
+      "port_id": ""
+     }
+    ]
+   },
+   "exp": "UNKNOWN"
+  }
+ ],
+ "eligibility": [
+  {
+   "id": "TC-T02-01",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": true,
+   "group": "1000"
+  },
+  {
+   "id": "TC-T02-02",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "UNKNOWN",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "LLDP_UNKNOWN"
+  },
+  {
+   "id": "TC-T02-03",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NEIGHBOR_PRESENT",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "LLDP_NEIGHBOR_PRESENT"
+  },
+  {
+   "id": "TC-T02-04",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 2500
+   },
+   "eligible": true,
+   "group": "Other"
+  },
+  {
+   "id": "TC-T02-05",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 10000
+   },
+   "eligible": true,
+   "group": "Other"
+  },
+  {
+   "id": "TC-T02-06",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01",
+     "00:00:5e:00:53:02"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "MAC_NOT_UNIQUE"
+  },
+  {
+   "id": "TC-T02-07",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": false,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "MAC_TABLE_UNREADABLE"
+  },
+  {
+   "id": "TC-T02-08",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": false,
+    "is_intermediate": false,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "PORT_DOWN"
+  },
+  {
+   "id": "TC-T02-09",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": true,
+    "speed_mbps": 1000
+   },
+   "eligible": false,
+   "reason": "INTERMEDIATE_DEVICE"
+  },
+  {
+   "id": "TC-T02-10",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": null
+   },
+   "eligible": false,
+   "reason": "SPEED_INVALID"
+  },
+  {
+   "id": "TC-T02-11",
+   "port": {
+    "name": "GE4",
+    "macs": [
+     "00:00:5e:00:53:01"
+    ],
+    "mac_table_read_ok": true,
+    "lldp": "NO_NEIGHBOR",
+    "port_up": true,
+    "is_intermediate": false,
+    "speed_mbps": 100
+   },
+   "eligible": true,
+   "group": "100"
+  }
+ ],
+ "roles": [
+  {
+   "id": "TC-T03-01",
+   "desc": "two independent access indicators",
+   "ports": [
+    {
+     "name": "GE4",
+     "macs": [
+      "00:00:5e:00:53:01"
+     ],
+     "mac_table_read_ok": true,
+     "lldp": "NO_NEIGHBOR",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": "access",
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE4": "ACCESS"
+   }
+  },
+  {
+   "id": "TC-T03-02",
+   "desc": "single indicator is not enough",
+   "ports": [
+    {
+     "name": "GE6",
+     "macs": [
+      "00:00:5e:00:53:01"
+     ],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE6": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-T03-03",
+   "desc": "26 MACs alone never make TRUNK/UPLINK",
+   "ports": [
+    {
+     "name": "GE2",
+     "macs": [
+      "00:00:5e:00:53:01",
+      "00:00:5e:00:53:02",
+      "00:00:5e:00:53:03",
+      "00:00:5e:00:53:04",
+      "00:00:5e:00:53:05",
+      "00:00:5e:00:53:06",
+      "00:00:5e:00:53:07",
+      "00:00:5e:00:53:08",
+      "00:00:5e:00:53:09",
+      "00:00:5e:00:53:0a",
+      "00:00:5e:00:53:0b",
+      "00:00:5e:00:53:0c",
+      "00:00:5e:00:53:0d",
+      "00:00:5e:00:53:0e",
+      "00:00:5e:00:53:0f",
+      "00:00:5e:00:53:10",
+      "00:00:5e:00:53:11",
+      "00:00:5e:00:53:12",
+      "00:00:5e:00:53:13",
+      "00:00:5e:00:53:14",
+      "00:00:5e:00:53:15",
+      "00:00:5e:00:53:16",
+      "00:00:5e:00:53:17",
+      "00:00:5e:00:53:18",
+      "00:00:5e:00:53:19",
+      "00:00:5e:00:53:1a"
+     ],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE2": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-T05-01",
+   "desc": "lag_id on two ports -> LAG",
+   "ports": [
+    {
+     "name": "GE21",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": 7,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    },
+    {
+     "name": "GE22",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": 7,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE21": "LAG",
+    "GE22": "LAG"
+   }
+  },
+  {
+   "id": "TC-T05-02",
+   "desc": "lag_id on one port only -> not LAG",
+   "ports": [
+    {
+     "name": "GE9",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": 8,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE9": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-T05-03",
+   "desc": "declared PortGroup HIS without lag_id is not LAG",
+   "ports": [
+    {
+     "name": "GE21",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    },
+    {
+     "name": "GE22",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE21": "UNKNOWN",
+    "GE22": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-T03-04",
+   "desc": "admin-declared uplink",
+   "ports": [
+    {
+     "name": "GE1",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": "UPLINK",
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE1": "UPLINK"
+   }
+  },
+  {
+   "id": "TC-T03-05",
+   "desc": "STP root port -> uplink",
+   "ports": [
+    {
+     "name": "GE1",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": true,
+     "vlan_mode": null,
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE1": "UPLINK"
+   }
+  },
+  {
+   "id": "TC-T03-06",
+   "desc": "switch-reported VLAN trunk",
+   "ports": [
+    {
+     "name": "GE10",
+     "macs": [],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": "trunk",
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE10": "TRUNK"
+   }
+  },
+  {
+   "id": "TC-T03-07",
+   "desc": "LLDP neighbor present blocks ACCESS",
+   "ports": [
+    {
+     "name": "GE5",
+     "macs": [
+      "00:00:5e:00:53:01"
+     ],
+     "mac_table_read_ok": true,
+     "lldp": "NEIGHBOR_PRESENT",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": null,
+     "stp_edge": true
+    }
+   ],
+   "exp": {
+    "GE5": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-T03-08",
+   "desc": "LLDP UNKNOWN does not count as an access indicator",
+   "ports": [
+    {
+     "name": "GE12",
+     "macs": [
+      "00:00:5e:00:53:01"
+     ],
+     "mac_table_read_ok": true,
+     "lldp": "UNKNOWN",
+     "lag_id": null,
+     "declared_role": null,
+     "stp_root_port": false,
+     "vlan_mode": "access",
+     "stp_edge": false
+    }
+   ],
+   "exp": {
+    "GE12": "UNKNOWN"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "TC-T03-09",
+   "kw": {
+    "a": "SW1:GE1",
+    "b": "RTR:1",
+    "evidence": [
+     "lldp"
+    ],
+    "ts": "2026-12-01T08:00:00+07:00",
+    "confidence": 0.9,
+    "status": "CONFIRMED"
+   },
+   "valid": true
+  },
+  {
+   "id": "TC-T03-10",
+   "kw": {
+    "a": "SW1:GE1",
+    "b": "RTR:1",
+    "evidence": [],
+    "ts": "2026-12-01T08:00:00+07:00",
+    "confidence": 0.9,
+    "status": "CONFIRMED"
+   },
+   "valid": false
+  },
+  {
+   "id": "TC-T03-11",
+   "kw": {
+    "a": "SW1:GE1",
+    "b": "RTR:1",
+    "evidence": [
+     "lldp"
+    ],
+    "ts": "",
+    "confidence": 0.9,
+    "status": "CONFIRMED"
+   },
+   "valid": false
+  },
+  {
+   "id": "TC-T03-12",
+   "kw": {
+    "a": "SW1:GE1",
+    "b": "RTR:1",
+    "evidence": [
+     "lldp"
+    ],
+    "ts": "2026-12-01T08:00:00+07:00",
+    "confidence": 1.5,
+    "status": "CONFIRMED"
+   },
+   "valid": false
+  },
+  {
+   "id": "TC-T03-13",
+   "kw": {
+    "a": "SW1:GE1",
+    "b": "RTR:1",
+    "evidence": [
+     "lldp"
+    ],
+    "ts": "2026-12-01T08:00:00+07:00",
+    "confidence": 0.5,
+    "status": "MAYBE"
+   },
+   "valid": false
+  }
+ ],
+ "edge_status": [
+  {
+   "id": "TC-T04-01",
+   "lldp_peer": "SW2",
+   "mac_peer": "SW2",
+   "exp": "CONFIRMED"
+  },
+  {
+   "id": "TC-T04-02",
+   "lldp_peer": "SW2",
+   "mac_peer": "SW3",
+   "exp": "CONFLICT"
+  },
+  {
+   "id": "TC-T04-03",
+   "lldp_peer": "SW2",
+   "mac_peer": null,
+   "exp": "SINGLE_SOURCE"
+  },
+  {
+   "id": "TC-T04-04",
+   "lldp_peer": null,
+   "mac_peer": null,
+   "exp": "UNKNOWN"
+  }
+ ],
+ "mac_events": [
+  {
+   "id": "TC-A05-01",
+   "desc": "MAC moves GE21->GE22 inside PortGroup HIS",
+   "snaps": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE21"
+      }
+     ]
+    },
+    {
+     "ts": "2026-12-01T09:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE22"
+      }
+     ]
+    }
+   ],
+   "events": 0,
+   "suppressed": 1
+  },
+  {
+   "id": "TC-A05-02",
+   "desc": "MAC moves GE4->GE6 (different groups)",
+   "snaps": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE4"
+      }
+     ]
+    },
+    {
+     "ts": "2026-12-01T09:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE6"
+      }
+     ]
+    }
+   ],
+   "events": 1,
+   "suppressed": 0,
+   "types": [
+    "MAC_MOVE"
+   ]
+  },
+  {
+   "id": "TC-A05-03",
+   "desc": "same MAC on GE21 and GE22 in one snapshot (inside group)",
+   "snaps": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE21"
+      },
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE22"
+      }
+     ]
+    }
+   ],
+   "events": 0,
+   "suppressed": 1
+  },
+  {
+   "id": "TC-T04-05",
+   "desc": "same MAC on GE4 and GE6 in one snapshot",
+   "snaps": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE4"
+      },
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE6"
+      }
+     ]
+    }
+   ],
+   "events": 1,
+   "suppressed": 0,
+   "types": [
+    "MAC_CONFLICT"
+   ]
+  },
+  {
+   "id": "TC-A05-04",
+   "desc": "MAC moves from GE21 to GE4 (leaves the group)",
+   "snaps": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE21"
+      }
+     ]
+    },
+    {
+     "ts": "2026-12-01T09:00:00+07:00",
+     "entries": [
+      {
+       "mac": "00:00:5e:00:53:01",
+       "port": "GE4"
+      }
+     ]
+    }
+   ],
+   "events": 1,
+   "suppressed": 0,
+   "types": [
+    "MAC_MOVE"
+   ]
+  }
+ ],
+ "loops": [
+  {
+   "id": "TC-T06-01",
+   "desc": "structural cycle only",
+   "signals": [],
+   "redundant": false,
+   "cycle": true,
+   "exp": "NOT_EVALUATED"
+  },
+  {
+   "id": "TC-T06-02",
+   "desc": "one strong signal + redundant path",
+   "signals": [
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    }
+   ],
+   "redundant": true,
+   "cycle": true,
+   "exp": "NOT_EVALUATED"
+  },
+  {
+   "id": "TC-T06-03",
+   "desc": "two strong signals from the SAME group",
+   "signals": [
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    },
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    }
+   ],
+   "redundant": true,
+   "cycle": false,
+   "exp": "NOT_EVALUATED"
+  },
+  {
+   "id": "TC-T06-04",
+   "desc": "two independent strong signals, no redundant path",
+   "signals": [
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    },
+    {
+     "name": "storm",
+     "group": "storm",
+     "strong": true
+    }
+   ],
+   "redundant": false,
+   "cycle": false,
+   "exp": "NOT_EVALUATED"
+  },
+  {
+   "id": "TC-T06-05",
+   "desc": "two independent strong signals + redundant path",
+   "signals": [
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    },
+    {
+     "name": "storm",
+     "group": "storm",
+     "strong": true
+    }
+   ],
+   "redundant": true,
+   "cycle": false,
+   "exp": "LOOP_CONFIRMED"
+  },
+  {
+   "id": "TC-T06-06",
+   "desc": "two weak signals + redundant path",
+   "signals": [
+    {
+     "name": "a",
+     "group": "a",
+     "strong": false
+    },
+    {
+     "name": "b",
+     "group": "b",
+     "strong": false
+    }
+   ],
+   "redundant": true,
+   "cycle": false,
+   "exp": "NOT_EVALUATED"
+  },
+  {
+   "id": "TC-T06-07",
+   "desc": "redundant path unknown (None)",
+   "signals": [
+    {
+     "name": "flap",
+     "group": "flap",
+     "strong": true
+    },
+    {
+     "name": "storm",
+     "group": "storm",
+     "strong": true
+    }
+   ],
+   "redundant": null,
+   "cycle": false,
+   "exp": "NOT_EVALUATED"
+  }
+ ]
+}

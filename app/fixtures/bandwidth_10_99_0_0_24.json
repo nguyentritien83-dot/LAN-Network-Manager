@@ -1,0 +1,133 @@
+{
+ "note": "DU LIEU TONG HOP (Demo/Fixture): bo dem byte cua cong. Khong phai du lieu that.",
+ "samples": [
+  {
+   "observed_at": "2026-12-12T13:40:00+07:00",
+   "switches": [
+    {
+     "switch_id": "sw-mau-1",
+     "name": "SW-MAU-1",
+     "ok": true,
+     "ports": [
+      {
+       "ifindex": 1,
+       "name": "Gi1/0/1",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 1000000000,
+       "out_octets": 2000000000
+      },
+      {
+       "ifindex": 2,
+       "name": "Fa1/0/2",
+       "oper_status": "up",
+       "speed_mbps": 100,
+       "counter_bits": 32,
+       "in_octets": 4294000000,
+       "out_octets": 100000
+      },
+      {
+       "ifindex": 3,
+       "name": "Gi1/0/3",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 5000000,
+       "out_octets": 9000000
+      },
+      {
+       "ifindex": 24,
+       "name": "Gi1/0/24",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 50000000000,
+       "out_octets": 70000000000
+      }
+     ]
+    },
+    {
+     "switch_id": "sw-mau-2",
+     "name": "SW-MAU-2",
+     "ok": true,
+     "ports": [
+      {
+       "ifindex": 5,
+       "name": "Te1/0/5",
+       "oper_status": "up",
+       "speed_mbps": 2500,
+       "counter_bits": 64,
+       "in_octets": 900000000000,
+       "out_octets": 10000000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "observed_at": "2026-12-12T13:40:30+07:00",
+   "switches": [
+    {
+     "switch_id": "sw-mau-1",
+     "name": "SW-MAU-1",
+     "ok": true,
+     "ports": [
+      {
+       "ifindex": 1,
+       "name": "Gi1/0/1",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 1375000000,
+       "out_octets": 2037500000
+      },
+      {
+       "ifindex": 2,
+       "name": "Fa1/0/2",
+       "oper_status": "up",
+       "speed_mbps": 100,
+       "counter_bits": 32,
+       "in_octets": 29032704,
+       "out_octets": 3850000
+      },
+      {
+       "ifindex": 3,
+       "name": "Gi1/0/3",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 12500000,
+       "out_octets": 12750000
+      },
+      {
+       "ifindex": 24,
+       "name": "Gi1/0/24",
+       "oper_status": "up",
+       "speed_mbps": 1000,
+       "counter_bits": 64,
+       "in_octets": 51800000000,
+       "out_octets": 70750000000
+      }
+     ]
+    },
+    {
+     "switch_id": "sw-mau-2",
+     "name": "SW-MAU-2",
+     "ok": true,
+     "ports": [
+      {
+       "ifindex": 5,
+       "name": "Te1/0/5",
+       "oper_status": "up",
+       "speed_mbps": 2500,
+       "counter_bits": 64,
+       "in_octets": 1000000,
+       "out_octets": 47500000
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

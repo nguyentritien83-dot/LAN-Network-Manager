@@ -1,0 +1,155 @@
+{
+ "note": "Cac CIDR de kiem thu chinh sach subnet",
+ "cases": [
+  {
+   "cidr": "10.99.0.0/24",
+   "valid": true,
+   "error_contains": ""
+  },
+  {
+   "cidr": "192.168.1.0/24",
+   "valid": true,
+   "error_contains": ""
+  },
+  {
+   "cidr": "172.16.5.0/28",
+   "valid": true,
+   "error_contains": ""
+  },
+  {
+   "cidr": "172.31.255.252/30",
+   "valid": true,
+   "error_contains": ""
+  },
+  {
+   "cidr": "10.99.0.0/22",
+   "valid": true,
+   "error_contains": ""
+  },
+  {
+   "cidr": "10.99.0.5/24",
+   "valid": false,
+   "error_contains": "bit may chu"
+  },
+  {
+   "cidr": "10.99.0.0/23/1",
+   "valid": false,
+   "error_contains": "CIDR phai"
+  },
+  {
+   "cidr": "10.99.0.0",
+   "valid": false,
+   "error_contains": "CIDR phai"
+  },
+  {
+   "cidr": "10.99.0.0/255.255.255.0",
+   "valid": false,
+   "error_contains": "CIDR phai"
+  },
+  {
+   "cidr": "300.1.1.0/24",
+   "valid": false,
+   "error_contains": "IPv4 khong hop le"
+  },
+  {
+   "cidr": "10.99.0.0/33",
+   "valid": false,
+   "error_contains": "prefix"
+  },
+  {
+   "cidr": "10.99.0.0/31",
+   "valid": false,
+   "error_contains": "/31"
+  },
+  {
+   "cidr": "10.99.0.4/32",
+   "valid": false,
+   "error_contains": "/32"
+  },
+  {
+   "cidr": "010.99.0.0/24",
+   "valid": false,
+   "error_contains": "IPv4 khong hop le"
+  },
+  {
+   "cidr": "10.99.0.0/024",
+   "valid": false,
+   "error_contains": "prefix"
+  },
+  {
+   "cidr": "",
+   "valid": false,
+   "error_contains": "khong rong"
+  },
+  {
+   "cidr": "abc",
+   "valid": false,
+   "error_contains": "CIDR phai"
+  },
+  {
+   "cidr": "2001:db8::/64",
+   "valid": false,
+   "error_contains": "IPv4"
+  },
+  {
+   "cidr": "8.8.8.0/24",
+   "valid": false,
+   "error_contains": "cong cong"
+  },
+  {
+   "cidr": "127.0.0.0/24",
+   "valid": false,
+   "error_contains": "loopback"
+  },
+  {
+   "cidr": "169.254.1.0/24",
+   "valid": false,
+   "error_contains": "link-local"
+  },
+  {
+   "cidr": "224.0.0.0/24",
+   "valid": false,
+   "error_contains": "multicast"
+  },
+  {
+   "cidr": "240.0.0.0/24",
+   "valid": false,
+   "error_contains": "reserved"
+  },
+  {
+   "cidr": "100.64.0.0/24",
+   "valid": false,
+   "error_contains": "CGNAT"
+  },
+  {
+   "cidr": "0.0.0.0/24",
+   "valid": false,
+   "error_contains": "0.0.0.0/8"
+  },
+  {
+   "cidr": "172.32.0.0/24",
+   "valid": false,
+   "error_contains": "cong cong"
+  },
+  {
+   "cidr": "192.0.2.0/24",
+   "valid": false,
+   "error_contains": "RFC 1918"
+  },
+  {
+   "cidr": "10.0.0.0/8",
+   "valid": false,
+   "error_contains": "vuot gioi han"
+  },
+  {
+   "cidr": "10.99.0.0/21",
+   "valid": false,
+   "error_contains": "vuot gioi han"
+  },
+  {
+   "cidr": "172.0.0.0/8",
+   "valid": false,
+   "error_contains": "cong cong"
+  }
+ ]
+}

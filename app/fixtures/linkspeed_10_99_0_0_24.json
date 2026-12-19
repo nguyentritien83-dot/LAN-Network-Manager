@@ -1,0 +1,24 @@
+{
+  "note": "Du lieu mau Link Speed cho 10.99.0.0/24 (MAU, KHONG phai du lieu that). Dung sau lan quet Discovery mau thu 1. Thoi diem tham chieu: 2026-12-12T13:40:00+07:00. sw-mau-1 doc luc 13:38 (moi); sw-mau-2 doc luc 13:10 (cu, STALE).",
+  "intermediate_macs": ["02:00:00:00:00:aa"],
+  "switches": [
+    {
+      "switch_id": "sw-mau-1", "name": "SW-MAU-1", "observed_at": "2026-12-12T13:38:00+07:00", "mac_table_ok": true,
+      "ports": [
+        {"ifindex": 1, "name": "Gi1/0/1", "oper_status": "up", "if_speed_bps": 1000000000, "if_high_speed_mbps": 1000, "role": "access", "lldp_neighbor": false, "macs": ["02:00:00:00:00:0a"]},
+        {"ifindex": 2, "name": "Fa1/0/2", "oper_status": "up", "if_speed_bps": 100000000, "if_high_speed_mbps": 100, "role": "access", "lldp_neighbor": false, "macs": ["02:00:00:00:00:0b"]},
+        {"ifindex": 3, "name": "Gi1/0/3", "oper_status": "up", "if_speed_bps": 1000000000, "if_high_speed_mbps": 1000, "role": "access", "lldp_neighbor": false, "macs": ["02:00:00:00:00:0c", "02:00:00:00:00:99"]},
+        {"ifindex": 24, "name": "Gi1/0/24", "oper_status": "up", "if_speed_bps": 1000000000, "if_high_speed_mbps": 1000, "role": "uplink", "lldp_neighbor": true, "macs": ["02:00:00:00:00:0e", "02:00:00:00:00:98", "02:00:00:00:00:97"]}
+      ]
+    },
+    {
+      "switch_id": "sw-mau-2", "name": "SW-MAU-2", "observed_at": "2026-12-12T13:10:00+07:00", "mac_table_ok": true,
+      "ports": [
+        {"ifindex": 5, "name": "Te1/0/5", "oper_status": "up", "if_speed_bps": 4294967295, "if_high_speed_mbps": 2500, "role": "access", "lldp_neighbor": false, "macs": ["02:00:00:00:00:14"]}
+      ]
+    }
+  ],
+  "agents": [
+    {"mac": "02:00:00:00:00:0e", "observed_at": "2026-12-12T13:39:00+07:00", "link_speed_mbps": 1000, "nic_name": "Ethernet"}
+  ]
+}

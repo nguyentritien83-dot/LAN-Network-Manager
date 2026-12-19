@@ -1,0 +1,18 @@
+{
+  "app_name": "LNM-proto",
+  "data_dir": "data",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "read_only": true,
+  "allow_network": false,
+  "backup_keep": 5,
+  "modules": {
+    "subnets":   { "enabled": false },
+    "devices":   { "enabled": false },
+    "discovery": { "enabled": false },
+    "switch":    { "enabled": false },
+    "topology":  { "enabled": false },
+    "alerts":    { "enabled": false },
+    "reports":   { "enabled": false }
+  }
+}

@@ -1,0 +1,426 @@
+# TRICH DOAN that tu ket qua pytest tren Windows 11 (Python 3.14.10), pilot B7.3 run_20261215_103500 (b7_3_evidence/windows_20261215_103500/pytest_py3.14.txt);
+# chi giu 4 khoi loi + dong FAILED + dong tong ket; da cat bot, KHONG sua noi dung cac dong giu lai.
+=================================== FAILURES ===================================
+_______ test_tai_ve_qua_http_khong_thoat[export-x/../../../etc/passwd] ________
+
+self = <urllib.request.HTTPHandler object at 0x00000257462E9550>
+http_class = <class 'http.client.HTTPConnection'>
+req = <urllib.request.Request object at 0x00000257462B0940>, http_conn_args = {}
+
+    def do_open(self, http_class, req, **http_conn_args):
+        """Return an HTTPResponse object for the request, using http_class.
+    
+        http_class must implement the HTTPConnection API from http.client.
+        """
+        host = req.host
+        if not host:
+            raise URLError('no host given')
+    
+        # will parse host:port
+        h = http_class(host, timeout=req.timeout, **http_conn_args)
+        h.set_debuglevel(self._debuglevel)
+    
+        headers = dict(req.unredirected_hdrs)
+        headers.update(req.headers)
+    
+        # TODO(jhylton): Should this be redesigned to handle
+        # persistent connections?
+    
+        # We want to make an HTTP/1.1 request, but the addinfourl
+        # class isn't prepared to deal with a persistent connection.
+        # It will try to read all remaining data from the socket,
+        # which will block while the server waits for the next request.
+        # So make sure the connection gets closed after the (only)
+        # request.
+        headers["Connection"] = "close"
+        headers = {name.title(): val for name, val in headers.items()}
+    
+        if req._tunnel_host:
+            tunnel_headers = {}
+            proxy_auth_hdr = "Proxy-Authorization"
+            if proxy_auth_hdr in headers:
+                tunnel_headers[proxy_auth_hdr] = headers[proxy_auth_hdr]
+                # Proxy-Authorization should not be sent to origin
+                # server.
+                del headers[proxy_auth_hdr]
+            h.set_tunnel(req._tunnel_host, headers=tunnel_headers)
+    
+        try:
+            try:
+>               h.request(req.get_method(), req.selector, req.data, headers,
+                          encode_chunked=req.has_header('Transfer-encoding'))
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1333: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1386: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1432: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1381: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1141: in _send_output
+    self.send(msg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <http.client.HTTPConnection object at 0x0000025743E29F40>
+data = b'GET /api/download?path=export-x/../../../etc/passwd HTTP/1.1\r\nAccept-Encoding: identity\r\nHost: 127.0.0.1:58556\r\nUser-Agent: Python-urllib/3.14\r\nConnection: close\r\n\r\n'
+
+    def send(self, data):
+        """Send 'data' to the server.
+        ``data`` can be a string object, a bytes object, an array object, a
+        file-like object that supports a .read() method, or an iterable object.
+        """
+    
+        if self.sock is None:
+            if self.auto_open:
+                self.connect()
+            else:
+                raise NotConnected()
+    
+        if self.debuglevel > 0:
+            print("send:", repr(data))
+        if hasattr(data, "read") :
+            if self.debuglevel > 0:
+                print("sending a readable")
+            encode = self._is_textIO(data)
+            if encode and self.debuglevel > 0:
+                print("encoding file using iso-8859-1")
+            while datablock := data.read(self.blocksize):
+                if encode:
+                    datablock = datablock.encode("iso-8859-1")
+                sys.audit("http.client.send", self, datablock)
+                self.sock.sendall(datablock)
+            return
+        sys.audit("http.client.send", self, data)
+        try:
+>           self.sock.sendall(data)
+E           ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1105: ConnectionAbortedError
+
+During handling of the above exception, another exception occurred:
+
+cl = <test_ui.Client object at 0x0000025745A043C0>
+p = 'export-x/../../../etc/passwd'
+
+    @pytest.mark.parametrize("p", ["../d/store/ui_runlog.json", "%2e%2e/x", "..%2fx", "export-x/../../../etc/passwd", "/etc/passwd", "C:/Windows/win.ini"])
+    def test_tai_ve_qua_http_khong_thoat(cl, p):
+        _export(cl)
+>       st, b, h = cl.req("/api/download?path=" + p)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_b6_security_review.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_ui.py:63: in req
+    with urllib.request.urlopen(r, timeout=20) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:187: in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:487: in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:504: in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:464: in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1362: in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <urllib.request.HTTPHandler object at 0x00000257462E9550>
+http_class = <class 'http.client.HTTPConnection'>
+req = <urllib.request.Request object at 0x00000257462B0940>, http_conn_args = {}
+
+    def do_open(self, http_class, req, **http_conn_args):
+        """Return an HTTPResponse object for the request, using http_class.
+    
+        http_class must implement the HTTPConnection API from http.client.
+        """
+        host = req.host
+        if not host:
+            raise URLError('no host given')
+    
+        # will parse host:port
+        h = http_class(host, timeout=req.timeout, **http_conn_args)
+        h.set_debuglevel(self._debuglevel)
+    
+        headers = dict(req.unredirected_hdrs)
+        headers.update(req.headers)
+    
+        # TODO(jhylton): Should this be redesigned to handle
+        # persistent connections?
+    
+        # We want to make an HTTP/1.1 request, but the addinfourl
+        # class isn't prepared to deal with a persistent connection.
+        # It will try to read all remaining data from the socket,
+        # which will block while the server waits for the next request.
+        # So make sure the connection gets closed after the (only)
+        # request.
+        headers["Connection"] = "close"
+        headers = {name.title(): val for name, val in headers.items()}
+    
+        if req._tunnel_host:
+            tunnel_headers = {}
+            proxy_auth_hdr = "Proxy-Authorization"
+            if proxy_auth_hdr in headers:
+                tunnel_headers[proxy_auth_hdr] = headers[proxy_auth_hdr]
+                # Proxy-Authorization should not be sent to origin
+                # server.
+                del headers[proxy_auth_hdr]
+            h.set_tunnel(req._tunnel_host, headers=tunnel_headers)
+    
+        try:
+            try:
+                h.request(req.get_method(), req.selector, req.data, headers,
+                          encode_chunked=req.has_header('Transfer-encoding'))
+            except OSError as err: # timeout error
+>               raise URLError(err)
+E               urllib.error.URLError: <urlopen error [WinError 10053] An established connection was aborted by the software in your host machine>
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1336: URLError
+----------------------------- Captured log setup ------------------------------
+INFO     lnm_ui:app_core.py:98 UI khoi dong, che do DEMO_FIXTURE, du lieu C:\Users\PA\AppData\Local\Temp\pytest-of-kimsoisoi\pytest-2\test_tai_ve_qua_http_khong_tho3\d
+---------------------------- Captured stderr call -----------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58562)
+------------------------------ Captured log call ------------------------------
+INFO     lnm_ui:app_core.py:173 Chon fixture single
+INFO     lnm_ui:server.py:67 HTTP "POST /api/profile HTTP/1.1" 200 -
+INFO     lnm_ui:server.py:67 HTTP "GET /api/subnets HTTP/1.1" 200 -
+INFO     lnm_ui:server.py:67 HTTP "POST /api/run HTTP/1.1" 202 -
+INFO     lnm_ui:scanner.py:137 Discovery 10.99.0.0/24: ACTIVE=4, LIKELY_IN_USE=2, POSSIBLY_FREE=0, UNKNOWN=248, EXCLUDED=0
+INFO     lnm_ui:service.py:155 LinkSpeed 10.99.0.0/24: 10=0, 100=1, 1000=1, OTHER=1, UNKNOWN=3
+INFO     lnm_ui:service.py:116 Topology 10.99.0.0/24: {'nodes': 22, 'links': 14, 'ports': 15, 'endpoints': 15, 'conflicts': 0, 'data_gaps': 2}
+INFO     lnm_ui:orchestrator.py:289 Integrated 10.99.0.0/24: overall=COMPLETE
+INFO     lnm_ui:app_core.py:272 Chay run-20261215T103524576304 ket thuc: SUCCESS
+INFO     lnm_ui:server.py:67 HTTP "GET /api/job HTTP/1.1" 200 -
+INFO     lnm_ui:app_core.py:363 Xuat bao cao subnet (csv): 3 tep
+INFO     lnm_ui:server.py:67 HTTP "POST /api/export HTTP/1.1" 200 -
+_ test_GET_khong_doi_hanh_vi[/api/download?path=export-x/../../../etc/passwd-ok1] _
+
+pr = <test_b7_3_post_reject.Probe object at 0x000002574629CB90>
+path = '/api/download?path=export-x/../../../etc/passwd', ok = (400, 404)
+
+    @pytest.mark.parametrize("path,ok", [("/api/state", (200,)), ("/api/download?path=export-x/../../../etc/passwd", (400, 404)),
+                                          ("/api/download?path=../../etc/hosts", (400, 404)), ("/api/download?path=export-x/../../../zzz/qqq", (400, 404))])
+    def test_GET_khong_doi_hanh_vi(pr, path, ok):
+        s = _conn(pr)
+>       s.sendall(_hdr(pr, None, path=path, method="GET"))
+E       ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+tests\test_b7_3_post_reject.py:264: ConnectionAbortedError
+----------------------------- Captured log setup ------------------------------
+INFO     lnm_ui:app_core.py:98 UI khoi dong, che do DEMO_FIXTURE, du lieu C:\Users\PA\AppData\Local\Temp\pytest-of-kimsoisoi\pytest-2\test_GET_khong_doi_hanh_vi__ap1\d
+_____ test_GET_khong_doi_hanh_vi[/api/download?path=../../etc/hosts-ok2] ______
+
+pr = <test_b7_3_post_reject.Probe object at 0x0000025743E5C4D0>
+path = '/api/download?path=../../etc/hosts', ok = (400, 404)
+
+    @pytest.mark.parametrize("path,ok", [("/api/state", (200,)), ("/api/download?path=export-x/../../../etc/passwd", (400, 404)),
+                                          ("/api/download?path=../../etc/hosts", (400, 404)), ("/api/download?path=export-x/../../../zzz/qqq", (400, 404))])
+    def test_GET_khong_doi_hanh_vi(pr, path, ok):
+        s = _conn(pr)
+        s.sendall(_hdr(pr, None, path=path, method="GET"))
+        data, _, end = _read_all(s)
+>       assert _status(data) in ok and end == "EOF"
+E       AssertionError: assert (None in (400, 404))
+E        +  where None = _status(b'')
+
+tests\test_b7_3_post_reject.py:266: AssertionError
+----------------------------- Captured log setup ------------------------------
+INFO     lnm_ui:app_core.py:98 UI khoi dong, che do DEMO_FIXTURE, du lieu C:\Users\PA\AppData\Local\Temp\pytest-of-kimsoisoi\pytest-2\test_GET_khong_doi_hanh_vi__ap2\d
+---------------------------- Captured stderr call -----------------------------
+----------------------------------------
+_______ TestSecurity.test_tai_ve_chong_duyet_thu_muc[../../etc/passwd] ________
+
+self = <urllib.request.HTTPHandler object at 0x00000257462E9550>
+http_class = <class 'http.client.HTTPConnection'>
+req = <urllib.request.Request object at 0x0000025744F52D00>, http_conn_args = {}
+
+    def do_open(self, http_class, req, **http_conn_args):
+        """Return an HTTPResponse object for the request, using http_class.
+    
+        http_class must implement the HTTPConnection API from http.client.
+        """
+        host = req.host
+        if not host:
+            raise URLError('no host given')
+    
+        # will parse host:port
+        h = http_class(host, timeout=req.timeout, **http_conn_args)
+        h.set_debuglevel(self._debuglevel)
+    
+        headers = dict(req.unredirected_hdrs)
+        headers.update(req.headers)
+    
+        # TODO(jhylton): Should this be redesigned to handle
+        # persistent connections?
+    
+        # We want to make an HTTP/1.1 request, but the addinfourl
+        # class isn't prepared to deal with a persistent connection.
+        # It will try to read all remaining data from the socket,
+        # which will block while the server waits for the next request.
+        # So make sure the connection gets closed after the (only)
+        # request.
+        headers["Connection"] = "close"
+        headers = {name.title(): val for name, val in headers.items()}
+    
+        if req._tunnel_host:
+            tunnel_headers = {}
+            proxy_auth_hdr = "Proxy-Authorization"
+            if proxy_auth_hdr in headers:
+                tunnel_headers[proxy_auth_hdr] = headers[proxy_auth_hdr]
+                # Proxy-Authorization should not be sent to origin
+                # server.
+                del headers[proxy_auth_hdr]
+            h.set_tunnel(req._tunnel_host, headers=tunnel_headers)
+    
+        try:
+            try:
+>               h.request(req.get_method(), req.selector, req.data, headers,
+                          encode_chunked=req.has_header('Transfer-encoding'))
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1333: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1386: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1432: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1381: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1141: in _send_output
+    self.send(msg)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <http.client.HTTPConnection object at 0x0000025743E2AE40>
+data = b'GET /api/download?path=../../etc/passwd HTTP/1.1\r\nAccept-Encoding: identity\r\nHost: 127.0.0.1:53829\r\nUser-Agent: Python-urllib/3.14\r\nConnection: close\r\n\r\n'
+
+    def send(self, data):
+        """Send 'data' to the server.
+        ``data`` can be a string object, a bytes object, an array object, a
+        file-like object that supports a .read() method, or an iterable object.
+        """
+    
+        if self.sock is None:
+            if self.auto_open:
+                self.connect()
+            else:
+                raise NotConnected()
+    
+        if self.debuglevel > 0:
+            print("send:", repr(data))
+        if hasattr(data, "read") :
+            if self.debuglevel > 0:
+                print("sending a readable")
+            encode = self._is_textIO(data)
+            if encode and self.debuglevel > 0:
+                print("encoding file using iso-8859-1")
+            while datablock := data.read(self.blocksize):
+                if encode:
+                    datablock = datablock.encode("iso-8859-1")
+                sys.audit("http.client.send", self, datablock)
+                self.sock.sendall(datablock)
+            return
+        sys.audit("http.client.send", self, data)
+        try:
+>           self.sock.sendall(data)
+E           ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1105: ConnectionAbortedError
+
+During handling of the above exception, another exception occurred:
+
+self = <test_ui.TestSecurity object at 0x00000257456846B0>
+cl = <test_ui.Client object at 0x0000025745AF6D60>, p = '../../etc/passwd'
+
+    @pytest.mark.parametrize("p", ["../../etc/passwd", "..%2f..%2fconfig.example.json", "/etc/passwd", "a\\b", "", "export-x/../../x", "%00"])
+    def test_tai_ve_chong_duyet_thu_muc(self, cl, p):
+>       st, _, _ = cl.req("/api/download?path=" + p)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ui.py:191: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_ui.py:63: in req
+    with urllib.request.urlopen(r, timeout=20) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:187: in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:487: in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:504: in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:464: in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1362: in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <urllib.request.HTTPHandler object at 0x00000257462E9550>
+http_class = <class 'http.client.HTTPConnection'>
+req = <urllib.request.Request object at 0x0000025744F52D00>, http_conn_args = {}
+
+    def do_open(self, http_class, req, **http_conn_args):
+        """Return an HTTPResponse object for the request, using http_class.
+    
+        http_class must implement the HTTPConnection API from http.client.
+        """
+        host = req.host
+        if not host:
+            raise URLError('no host given')
+    
+        # will parse host:port
+        h = http_class(host, timeout=req.timeout, **http_conn_args)
+        h.set_debuglevel(self._debuglevel)
+    
+        headers = dict(req.unredirected_hdrs)
+        headers.update(req.headers)
+    
+        # TODO(jhylton): Should this be redesigned to handle
+        # persistent connections?
+    
+        # We want to make an HTTP/1.1 request, but the addinfourl
+        # class isn't prepared to deal with a persistent connection.
+        # It will try to read all remaining data from the socket,
+        # which will block while the server waits for the next request.
+        # So make sure the connection gets closed after the (only)
+        # request.
+        headers["Connection"] = "close"
+        headers = {name.title(): val for name, val in headers.items()}
+    
+        if req._tunnel_host:
+            tunnel_headers = {}
+            proxy_auth_hdr = "Proxy-Authorization"
+            if proxy_auth_hdr in headers:
+                tunnel_headers[proxy_auth_hdr] = headers[proxy_auth_hdr]
+                # Proxy-Authorization should not be sent to origin
+                # server.
+                del headers[proxy_auth_hdr]
+            h.set_tunnel(req._tunnel_host, headers=tunnel_headers)
+    
+        try:
+            try:
+                h.request(req.get_method(), req.selector, req.data, headers,
+                          encode_chunked=req.has_header('Transfer-encoding'))
+            except OSError as err: # timeout error
+>               raise URLError(err)
+E               urllib.error.URLError: <urlopen error [WinError 10053] An established connection was aborted by the software in your host machine>
+
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1336: URLError
+----------------------------- Captured log setup ------------------------------
+INFO     lnm_ui:app_core.py:98 UI khoi dong, che do DEMO_FIXTURE, du lieu C:\Users\PA\AppData\Local\Temp\pytest-of-kimsoisoi\pytest-2\test_tai_ve_chong_duyet_thu_mu0\d
+---------------------------- Captured stderr call -----------------------------
+----------------------------------------
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+FAILED tests/test_b6_security_review.py::test_tai_ve_qua_http_khong_thoat[export-x/../../../etc/passwd]
+FAILED tests/test_b7_3_post_reject.py::test_GET_khong_doi_hanh_vi[/api/download?path=export-x/../../../etc/passwd-ok1]
+FAILED tests/test_b7_3_post_reject.py::test_GET_khong_doi_hanh_vi[/api/download?path=../../etc/hosts-ok2]
+FAILED tests/test_ui.py::TestSecurity::test_tai_ve_chong_duyet_thu_muc[../../etc/passwd]
+4 failed, 1015 passed, 11 skipped in 105.04s (0:01:45)

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="lnm-token" content="__LNM_TOKEN__">
+<title>LAN Network Manager</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">LAN Network Manager<small>Trung tâm vận hành mạng</small></span></div>
+    <nav id="nav" aria-label="Điều hướng chức năng"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <div class="content">
+    <header class="top">
+      <div class="crumb" id="crumb"></div>
+      <div class="spacer"></div>
+      <span id="modeBadge" class="badge mode-demo">Demo/Fixture</span>
+      <span id="jobBadge" class="badge job-idle">Chưa chạy</span>
+      <span id="monBadge" class="badge s-UNKNOWN" hidden></span>
+      <label class="subsel">Subnet <select id="subnetSel"></select></label>
+      <label class="subsel"><span id="langLbl">Ngôn ngữ</span> <select id="langSel"><option value="vi">Tiếng Việt</option><option value="en">English</option></select></label>
+      <div class="user" title="Phiên làm việc cục bộ, chỉ truy cập từ máy này"><span class="user-av" aria-hidden="true"></span><span class="user-tx">Phiên cục bộ<small>127.0.0.1</small></span></div>
+    </header>
+    <div id="alarmBar" class="alarm" role="alert" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <footer class="foot" id="foot"></footer>
+  </div>
+</div>
+<div id="toasts" class="toasts" aria-live="polite" aria-atomic="false"></div>
+<script src="/app.js"></script>
+</body>
+</html>

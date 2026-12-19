@@ -1,0 +1,913 @@
+{
+ "calendar_default": "I2",
+ "note": "SYNTHETIC",
+ "cases": [
+  {
+   "id": "TC-D02-01",
+   "desc": "5 valid scans in one day",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T09:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T10:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T11:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T12:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-02",
+   "desc": "5 valid scans over 68h (2d20h)",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T04:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-03",
+   "desc": "only 4 valid scans over 4 days",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-04",
+   "desc": "5 valid scans, exactly 72h, 4 calendar dates",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "POSSIBLY_FREE",
+    "I1": "POSSIBLY_FREE"
+   }
+  },
+  {
+   "id": "TC-D02-05",
+   "desc": "5 valid scans, 71h59m",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T07:59:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-06",
+   "desc": ">=72h but valid scans on only 2 calendar dates",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T09:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T10:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T09:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "POSSIBLY_FREE"
+   }
+  },
+  {
+   "id": "TC-D02-07",
+   "desc": "5 scans, one probe error in the middle cuts the chain",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": false,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-07b",
+   "desc": "invalid scan BEFORE a qualifying chain does not block it",
+   "obs": [
+    {
+     "ts": "2026-12-01T06:00:00+07:00",
+     "probe_ok": false,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "POSSIBLY_FREE",
+    "I1": "POSSIBLY_FREE"
+   }
+  },
+  {
+   "id": "TC-D02-08",
+   "desc": "clock goes backwards between scans",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-01T12:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-09a",
+   "desc": "evidence reappears in the current scan",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "ACTIVE",
+    "I1": "ACTIVE"
+   }
+  },
+  {
+   "id": "TC-D02-09b",
+   "desc": "evidence within the recent window (4 prior scans): LIKELY_IN_USE, never POSSIBLY_FREE",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "LIKELY_IN_USE",
+    "I1": "LIKELY_IN_USE"
+   }
+  },
+  {
+   "id": "TC-D02-09c",
+   "desc": "old evidence, then 5 clean scans spanning 84h",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-05T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-05T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "POSSIBLY_FREE",
+    "I1": "POSSIBLY_FREE"
+   }
+  },
+  {
+   "id": "TC-D02-10",
+   "desc": "ARP unavailable in every scan (no valid scan)",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": false,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": false,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": false,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": false,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": false,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-11",
+   "desc": "5 clean scans over 72h but the current scan is a probe error",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": false,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "UNKNOWN",
+    "I1": "UNKNOWN"
+   }
+  },
+  {
+   "id": "TC-D02-12",
+   "desc": "excluded IP",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T20:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "excluded": true,
+   "exp": {
+    "I2": "EXCLUDED",
+    "I1": "EXCLUDED"
+   }
+  },
+  {
+   "id": "TC-D02-13",
+   "desc": "UTC timestamps: local calendar dates are used",
+   "obs": [
+    {
+     "ts": "2026-12-01T01:00:00+00:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T01:00:00+00:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T01:00:00+00:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T13:00:00+00:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T01:00:00+00:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "exp": {
+    "I2": "POSSIBLY_FREE",
+    "I1": "POSSIBLY_FREE"
+   }
+  },
+  {
+   "id": "TC-D05-01",
+   "desc": "one IP, two MACs, responding: conflict, both MACs kept",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": [
+      "00:00:5e:00:53:01",
+      "00:00:5e:00:53:02"
+     ]
+    }
+   ],
+   "exp": {
+    "I2": "ACTIVE",
+    "I1": "ACTIVE"
+   },
+   "conflict": true,
+   "macs": [
+    "00:00:5e:00:53:01",
+    "00:00:5e:00:53:02"
+   ]
+  },
+  {
+   "id": "TC-D05-02",
+   "desc": "one IP, two MACs via ARP only: conflict, LIKELY_IN_USE",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": [
+      "00:00:5e:00:53:01",
+      "00:00:5e:00:53:02"
+     ]
+    }
+   ],
+   "exp": {
+    "I2": "LIKELY_IN_USE",
+    "I1": "LIKELY_IN_USE"
+   },
+   "conflict": true,
+   "macs": [
+    "00:00:5e:00:53:01",
+    "00:00:5e:00:53:02"
+   ]
+  },
+  {
+   "id": "TC-D05-03",
+   "desc": "one MAC only: no conflict",
+   "obs": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": [
+      "00:00:5e:00:53:01"
+     ]
+    }
+   ],
+   "exp": {
+    "I2": "ACTIVE",
+    "I1": "ACTIVE"
+   },
+   "conflict": false,
+   "macs": [
+    "00:00:5e:00:53:01"
+   ]
+  }
+ ],
+ "scope": [
+  {
+   "id": "TC-D06-01",
+   "cidr": "10.0.0.0/24",
+   "excl": [],
+   "exp": []
+  },
+  {
+   "id": "TC-D06-02",
+   "cidr": "8.8.8.0/24",
+   "excl": [],
+   "exp": [
+    "NOT_RFC1918"
+   ]
+  },
+  {
+   "id": "TC-D06-03",
+   "cidr": "192.168.1.5/24",
+   "excl": [],
+   "exp": [
+    "HOST_BITS_SET"
+   ]
+  },
+  {
+   "id": "TC-D06-04",
+   "cidr": "2001:db8::/64",
+   "excl": [],
+   "exp": [
+    "NOT_IPV4"
+   ]
+  },
+  {
+   "id": "TC-D06-05",
+   "cidr": "10.0.0.0/22",
+   "excl": [],
+   "exp": [],
+   "hosts": 1022
+  },
+  {
+   "id": "TC-D06-06",
+   "cidr": "10.0.0.0/21",
+   "excl": [],
+   "exp": [
+    "HOST_LIMIT_EXCEEDED"
+   ],
+   "hosts": 2046
+  },
+  {
+   "id": "TC-D06-07",
+   "cidr": "10.0.0.0/21",
+   "excl": [
+    "10.0.4.0/22"
+   ],
+   "exp": [],
+   "hosts": 1023
+  },
+  {
+   "id": "TC-D06-08",
+   "cidr": "10.0.0.0/21",
+   "excl": [
+    "10.0.4.0/23"
+   ],
+   "exp": [
+    "HOST_LIMIT_EXCEEDED"
+   ],
+   "hosts": 1534
+  },
+  {
+   "id": "TC-D06-09",
+   "cidr": "10.0.0.0/21",
+   "excl": [
+    "10.0.4.1-10.0.7.254"
+   ],
+   "exp": [],
+   "hosts": 1024
+  },
+  {
+   "id": "TC-D06-10",
+   "cidr": "10.0.0.0/21",
+   "excl": [
+    "10.0.4.2-10.0.7.254"
+   ],
+   "exp": [
+    "HOST_LIMIT_EXCEEDED"
+   ],
+   "hosts": 1025
+  }
+ ],
+ "overlap": [
+  {
+   "id": "TC-D06-11",
+   "cidrs": [
+    "192.168.1.0/24",
+    "192.168.1.128/25"
+   ],
+   "exp": 1
+  },
+  {
+   "id": "TC-D06-12",
+   "cidrs": [
+    "192.168.1.0/24",
+    "192.168.2.0/24"
+   ],
+   "exp": 0
+  }
+ ]
+}

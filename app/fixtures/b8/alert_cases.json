@@ -1,0 +1,222 @@
+{
+ "note": "SYNTHETIC; severities/thresholds PROVISIONAL (no approved thresholds)",
+ "provisional_threshold": 3,
+ "connectivity": [
+  {
+   "id": "TC-A04-01",
+   "desc": "latest scan invalid -> insufficient evidence",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": false,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": true,
+   "sw_ok": true,
+   "exp": "EVIDENCE_INSUFFICIENT"
+  },
+  {
+   "id": "TC-A04-02",
+   "desc": "3 valid no-reply scans after prior presence -> unreachable",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": true,
+   "sw_ok": true,
+   "exp": "DEVICE_UNREACHABLE"
+  },
+  {
+   "id": "TC-A04-03",
+   "desc": "switch data not readable -> never unreachable",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": true,
+   "sw_ok": false,
+   "exp": "EVIDENCE_INSUFFICIENT"
+  },
+  {
+   "id": "TC-A04-04",
+   "desc": "2 valid no-reply scans (below provisional threshold) -> no alert",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": true,
+   "sw_ok": true,
+   "exp": null
+  },
+  {
+   "id": "TC-A04-05",
+   "desc": "never seen before -> no unreachable alert",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": false,
+   "sw_ok": true,
+   "exp": null
+  },
+  {
+   "id": "TC-A04-06",
+   "desc": "an invalid scan breaks the unreachable run",
+   "hist": [
+    {
+     "ts": "2026-12-01T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": true,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-02T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-03T08:00:00+07:00",
+     "probe_ok": false,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-04T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    },
+    {
+     "ts": "2026-12-05T08:00:00+07:00",
+     "probe_ok": true,
+     "arp_ok": true,
+     "responded": false,
+     "macs": []
+    }
+   ],
+   "seen": true,
+   "sw_ok": true,
+   "exp": null
+  },
+  {
+   "id": "TC-A04-07",
+   "desc": "empty history",
+   "hist": [],
+   "seen": true,
+   "sw_ok": true,
+   "exp": "EVIDENCE_INSUFFICIENT"
+  }
+ ]
+}

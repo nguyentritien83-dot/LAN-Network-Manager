@@ -1,0 +1,28 @@
+# TRICH DOAN that tu ket qua pytest tren Windows 11 (Python 3.14.10), pilot 2026-12-14; da cat bot, chi giu phan phuc vu test phan loai
+_______ test_tai_ve_qua_http_khong_thoat[export-x/../../../etc/passwd] ________
+            raise URLError('no host given')
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1333: 
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1386: in request
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1432: in _send_request
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1381: in endheaders
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1141: in _send_output
+E           ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1105: ConnectionAbortedError
+_______ TestSecurity.test_tai_ve_chong_duyet_thu_muc[../../etc/passwd] ________
+            raise URLError('no host given')
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py:1333: 
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1386: in request
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1432: in _send_request
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1381: in endheaders
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1141: in _send_output
+E           ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+C:\Users\PA\AppData\Local\Programs\Python\Python314\Lib\http\client.py:1105: ConnectionAbortedError
+_______ test_lop1_chuoi_hop_le_tu_chan_khi_lop2_bi_vo_hieu[/etc/passwd] _______
+
+________________ test_tai_ve_qua_http_khong_thoat[/etc/passwd] ________________
+
+__________ TestSecurity.test_tai_ve_chong_duyet_thu_muc[/etc/passwd] __________
+
+FAILED tests/test_b6_security_review.py::test_tai_ve_qua_http_khong_thoat[export-x/../../../etc/passwd]
+FAILED tests/test_ui.py::TestSecurity::test_tai_ve_chong_duyet_thu_muc[../../etc/passwd]
+2 failed, 986 passed, 8 skipped in 91.27s (0:01:31)

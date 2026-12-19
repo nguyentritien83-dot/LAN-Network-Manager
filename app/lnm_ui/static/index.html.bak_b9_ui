@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="lnm-token" content="__LNM_TOKEN__">
+<title>LAN Network Manager</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">LAN Network Manager</div>
+  <span id="modeBadge" class="badge mode-demo">Demo/Fixture</span>
+  <span id="jobBadge" class="badge job-idle">Chưa chạy</span>
+  <span id="monBadge" class="badge s-UNKNOWN" hidden></span>
+  <div class="spacer"></div>
+  <label class="subsel">Subnet: <select id="subnetSel"></select></label>
+  <label class="subsel"><span id="langLbl">Ngôn ngữ</span>: <select id="langSel"><option value="vi">Tiếng Việt</option><option value="en">English</option></select></label>
+</header>
+<div id="alarmBar" class="alarm" role="alert" hidden></div>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<footer class="foot" id="foot"></footer>
+<script src="/app.js"></script>
+</body>
+</html>

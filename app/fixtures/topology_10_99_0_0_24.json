@@ -1,0 +1,403 @@
+{
+  "note": "Du lieu mau Topology cho 10.99.0.0/24 (MAU, KHONG phai du lieu that). Dung cung fixture Discovery lan 1 va Link Speed (B2b). sw-mau-2 doc luc 13:10 (cu) va khong co LLDP.",
+  "devices": [
+    {
+      "device_id": "router-1",
+      "name": "Vigor-MAU",
+      "kind": "router",
+      "macs": [
+        "02:00:00:00:00:d1"
+      ]
+    },
+    {
+      "device_id": "sw-core",
+      "name": "G2282x-MAU",
+      "kind": "switch",
+      "macs": [
+        "02:00:00:00:00:c0"
+      ]
+    },
+    {
+      "device_id": "sw-mau-1",
+      "name": "SW-MAU-1",
+      "kind": "switch",
+      "macs": [
+        "02:00:00:00:00:a1"
+      ]
+    },
+    {
+      "device_id": "sw-mau-2",
+      "name": "SW-MAU-2",
+      "kind": "switch",
+      "macs": [
+        "02:00:00:00:00:a2"
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "switch_id": "sw-core",
+      "observed_at": "2026-12-12T13:38:00+07:00",
+      "interfaces": [
+        {
+          "ifindex": 1,
+          "name": "GE1",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": "Router"
+        },
+        {
+          "ifindex": 2,
+          "name": "GE2",
+          "oper_status": "up",
+          "vlan_mode": "trunk",
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 3,
+          "name": "GE3",
+          "oper_status": "up",
+          "vlan_mode": "trunk",
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 10,
+          "name": "GE10",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 12,
+          "name": "GE12",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 15,
+          "name": "GE15",
+          "oper_status": "up",
+          "vlan_mode": "access",
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 16,
+          "name": "GE16",
+          "oper_status": "down",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 21,
+          "name": "GE21",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 22,
+          "name": "GE22",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        }
+      ],
+      "lldp": {
+        "read_ok": true,
+        "neighbors": [
+          {
+            "local_ifindex": 1,
+            "chassis_mac": "02:00:00:00:00:d1",
+            "port_id": "LAN1",
+            "sys_name": "Vigor-MAU"
+          },
+          {
+            "local_ifindex": 2,
+            "chassis_mac": "02:00:00:00:00:a1",
+            "port_id": "Gi1/0/24",
+            "sys_name": "SW-MAU-1"
+          },
+          {
+            "local_ifindex": 3,
+            "chassis_mac": "02:00:00:00:00:a2",
+            "port_id": "Te1/0/24",
+            "sys_name": "SW-MAU-2"
+          }
+        ]
+      },
+      "mac_table": {
+        "read_ok": true,
+        "entries": [
+          {
+            "ifindex": 1,
+            "mac": "02:00:00:00:00:d1",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:a1",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:0a",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:0b",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:0c",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:99",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:0e",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:98",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:97",
+            "vlan": 1
+          },
+          {
+            "ifindex": 3,
+            "mac": "02:00:00:00:00:a2",
+            "vlan": 1
+          },
+          {
+            "ifindex": 3,
+            "mac": "02:00:00:00:00:14",
+            "vlan": 1
+          },
+          {
+            "ifindex": 10,
+            "mac": "02:00:00:00:01:01",
+            "vlan": 1
+          },
+          {
+            "ifindex": 10,
+            "mac": "02:00:00:00:01:02",
+            "vlan": 1
+          },
+          {
+            "ifindex": 10,
+            "mac": "02:00:00:00:01:03",
+            "vlan": 1
+          },
+          {
+            "ifindex": 12,
+            "mac": "02:00:00:00:02:01",
+            "vlan": 1
+          },
+          {
+            "ifindex": 12,
+            "mac": "02:00:00:00:02:02",
+            "vlan": 1
+          },
+          {
+            "ifindex": 15,
+            "mac": "02:00:00:00:00:5f",
+            "vlan": 1
+          },
+          {
+            "ifindex": 21,
+            "mac": "02:00:00:00:00:48",
+            "vlan": 1
+          },
+          {
+            "ifindex": 22,
+            "mac": "02:00:00:00:00:48",
+            "vlan": 1
+          }
+        ]
+      }
+    },
+    {
+      "switch_id": "sw-mau-1",
+      "observed_at": "2026-12-12T13:38:00+07:00",
+      "interfaces": [
+        {
+          "ifindex": 1,
+          "name": "Gi1/0/1",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 2,
+          "name": "Fa1/0/2",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 3,
+          "name": "Gi1/0/3",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 24,
+          "name": "Gi1/0/24",
+          "oper_status": "up",
+          "vlan_mode": "trunk",
+          "lag_id": null,
+          "label": null
+        }
+      ],
+      "lldp": {
+        "read_ok": true,
+        "neighbors": [
+          {
+            "local_ifindex": 24,
+            "chassis_mac": "02:00:00:00:00:c0",
+            "port_id": "GE2",
+            "sys_name": "G2282x-MAU"
+          }
+        ]
+      },
+      "mac_table": {
+        "read_ok": true,
+        "entries": [
+          {
+            "ifindex": 1,
+            "mac": "02:00:00:00:00:0a",
+            "vlan": 1
+          },
+          {
+            "ifindex": 2,
+            "mac": "02:00:00:00:00:0b",
+            "vlan": 1
+          },
+          {
+            "ifindex": 3,
+            "mac": "02:00:00:00:00:0c",
+            "vlan": 1
+          },
+          {
+            "ifindex": 3,
+            "mac": "02:00:00:00:00:99",
+            "vlan": 1
+          },
+          {
+            "ifindex": 24,
+            "mac": "02:00:00:00:00:c0",
+            "vlan": 1
+          },
+          {
+            "ifindex": 24,
+            "mac": "02:00:00:00:00:0e",
+            "vlan": 1
+          },
+          {
+            "ifindex": 24,
+            "mac": "02:00:00:00:00:98",
+            "vlan": 1
+          },
+          {
+            "ifindex": 24,
+            "mac": "02:00:00:00:00:97",
+            "vlan": 1
+          }
+        ]
+      }
+    },
+    {
+      "switch_id": "sw-mau-2",
+      "observed_at": "2026-12-12T13:10:00+07:00",
+      "interfaces": [
+        {
+          "ifindex": 5,
+          "name": "Te1/0/5",
+          "oper_status": "up",
+          "vlan_mode": null,
+          "lag_id": null,
+          "label": null
+        },
+        {
+          "ifindex": 24,
+          "name": "Te1/0/24",
+          "oper_status": "up",
+          "vlan_mode": "trunk",
+          "lag_id": null,
+          "label": null
+        }
+      ],
+      "lldp": {
+        "read_ok": false,
+        "neighbors": []
+      },
+      "mac_table": {
+        "read_ok": true,
+        "entries": [
+          {
+            "ifindex": 5,
+            "mac": "02:00:00:00:00:14",
+            "vlan": 1
+          },
+          {
+            "ifindex": 24,
+            "mac": "02:00:00:00:00:c0",
+            "vlan": 1
+          }
+        ]
+      }
+    }
+  ],
+  "admin": {
+    "port_roles": [
+      {
+        "switch_id": "sw-core",
+        "ifindex": 1,
+        "role": "uplink"
+      }
+    ],
+    "port_groups": [
+      {
+        "group_id": "grp-his",
+        "switch_id": "sw-core",
+        "members": [
+          21,
+          22
+        ],
+        "label": "HIS GE21+GE22"
+      }
+    ],
+    "unmanaged_segments": [
+      {
+        "segment_id": "seg-canteen",
+        "name": "Switch khong quan ly (canteen) - mau",
+        "switch_id": "sw-core",
+        "ifindex": 10
+      }
+    ]
+  }
+}
