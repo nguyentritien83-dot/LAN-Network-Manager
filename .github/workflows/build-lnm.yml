@@ -1,0 +1,47 @@
+name: Build LNM Windows Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.13 x64
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          architecture: "x64"
+
+      - name: Build single EXE
+        shell: cmd
+        run: |
+          if not exist "app\exe_build\BUILD_LNM_B8_SINGLE_EXE.bat" (
+            echo Missing build script!
+            exit /b 1
+          )
+          call app\exe_build\BUILD_LNM_B8_SINGLE_EXE.bat
+
+      - name: Collect artifacts
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist_release | Out-Null
+          Get-ChildItem -Path app -Recurse -Include *.exe,SHA256SUMS.txt -ErrorAction SilentlyContinue |
+            Copy-Item -Destination dist_release -Force
+          Get-ChildItem -Path dist_release
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LNM-Windows-Release
+          path: dist_release/*
+          if-no-files-found: error
